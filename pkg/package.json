@@ -1,0 +1,15 @@
+{
+  "name": "wizard-staff",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "wizard_staff_bg.wasm",
+    "wizard_staff.js",
+    "wizard_staff.d.ts"
+  ],
+  "main": "wizard_staff.js",
+  "types": "wizard_staff.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

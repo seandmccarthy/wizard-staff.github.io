@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Wizard Staff Generator</title>
+    <style>
+        body {
+            font-family: monospace;
+            background: #c8c8d0;
+            color: #1a1a2e;
+            padding: 2rem;
+        }
+        input {
+            font-size: 1.2rem;
+            padding: 0.5rem;
+            width: 300px;
+            background: #ffffff;
+            color: #1a1a2e;
+            border: 1px solid #888;
+        }
+        button {
+            font-family: monospace;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            margin-left: 0.5rem;
+            background: #555;
+            color: #fff;
+            border: 1px solid #333;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #777;
+        }
+        canvas {
+            margin-top: 1rem;
+            /* Nearest-neighbour scaling: keeps pixels crisp instead of blurry */
+            image-rendering: pixelated;
+            /* Display 200x48 canvas at 6x scale (1200x288) */
+            width: 1200px;
+            height: 288px;
+            border: 1px solid #888;
+        }
+    </style>
+</head>
+<body>
+    <h1>Wizard Staff Generator</h1>
+    <p><em>All (code) wizards deserve a staff.</em></p>
+    <label for="seed">Name thyself:</label>
+    <input type="text" id="seed" value="Gandalf" />
+    <button id="save">Save PNG</button>
+    <br />
+    <canvas id="canvas" width="200" height="48"></canvas>
+
+    <!-- type="module" enables ES module imports and top-level await -->
+    <script type="module" src="./index.js"></script>
+</body>
+</html>
